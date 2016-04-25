@@ -20,6 +20,8 @@ Snaps are a great way to deploy and manage software, but you will need to be fam
 
 It starts with creating a folder structure with the source you want to build and the `snapcraft.yaml` file. This file is a recipe which is used to generate the snap from the source and whatever else you want it to pull in. snapcraft will take care of as much of the background work like pulling in dependencies as possible. So 'anything' includes things like packages of course, but a snapcraft can take care of building from source just as well.
 
+**IMPORTANT:** This guide is for building snaps on an older, rolling image of Snappy and will be updated once Ubuntu Core 16.04 is released.
+
 ### Step 1: get snapcraft
 
 *NOTE: There is a bug in Core right now which requires you to enter this command to make sudo work:*
