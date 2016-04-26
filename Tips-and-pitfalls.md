@@ -1,3 +1,13 @@
+## Tips
+
+Be verbose in your init scripts. It helps track down problems
+
+--
+
+Use `security-template: unconfined` in your interfaces at the beginning, to set things up, then try to make it work with the restrictions put in place by Snappy.
+
+## Pitfalls
+
 When working on a single part, you may get an error message about conflicting folder content when reaching the staging stage. It's very likely that one of your dependencies has been updated while the the other part still contains references to the old packages. Just `snappy clean` the relevant parts.
 
 --
