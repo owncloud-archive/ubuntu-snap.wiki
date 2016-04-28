@@ -8,6 +8,10 @@ Use `security-template: unconfined` in your interfaces at the beginning, to set 
 
 ## Pitfalls
 
+All custom commands use a wrapper which changes the working dir to $SNAP_DATA, so you must give a path as an argument if you expect an output in the folder your script is working in
+
+--
+
 When working on a single part, you may get an error message about conflicting folder content when reaching the staging stage. It's very likely that one of your dependencies has been updated while the the other part still contains references to the old packages. Just `snappy clean` the relevant parts.
 
 --
