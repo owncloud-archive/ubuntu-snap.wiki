@@ -14,6 +14,8 @@ Snaps are a great way to deploy and manage software, but you will need to be fam
 * Python and or Go
 * Daemons 
 
+Here you can find [a video explaining the basics of a snap](http://summit.ubuntu.com/uos-1605/meeting/22682/anatomy-of-a-snap/).
+
 ## So how does building a Snap work?
 
 ### Overview
